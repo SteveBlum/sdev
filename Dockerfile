@@ -1,4 +1,4 @@
-FROM opensuse/tumbleweed@sha256:f4337be3a37b042178fa63ac5355959194b1094e616fcd52b7f2211556238b70
+FROM opensuse/tumbleweed@sha256:e85bea602e4e8ac41ba346f62f9a4d691f48e3e1b181ed3bbef5c94aae140b2a
 LABEL maintainer="Steve Blum"
 LABEL description="My personal development envionment"
 
